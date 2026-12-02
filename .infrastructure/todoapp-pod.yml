@@ -25,17 +25,17 @@ spec:
       - name: PORT
         value: "3306"
     ports:
-    - containerPort: 8080
+    - containerPort: 8000
     livenessProbe:
       httpGet:
         path: api/health
-        port: 8080
+        port: 8000
       initialDelaySeconds: 60
       periodSeconds: 5
     readinessProbe:
       httpGet:
         path: api/ready
-        port: 8080
+        port: 8000
       initialDelaySeconds: 5
       periodSeconds: 5
 
@@ -68,16 +68,16 @@ spec:
       - name: PORT
         value: "3306"
     ports:
-    - containerPort: 8080
+    - containerPort: 8000
     livenessProbe:
       httpGet:
         path: api/health
-        port: 8080
+        port: 8000
       initialDelaySeconds: 60
       periodSeconds: 5
     readinessProbe:
       httpGet:
         path: api/ready
-        port: 8080
+        port: 8000
       initialDelaySeconds: 5
       periodSeconds: 5

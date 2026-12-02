@@ -13,7 +13,7 @@ kubectl apply -f .infrastructure/nodeport.yml
 ## Test app using ClusterIP DNS from busybox
 
 ```bash
-kubectl exec -it -n todoapp busybox -- curl http://cluster-todoapp.todoapp.svc.cluster.local:80
+kubectl exec -it -n todoapp busybox -- wget -O- http://cluster-todoapp.todoapp.svc.cluster.local:80
 ```
 
 ## Test app using port-forward
