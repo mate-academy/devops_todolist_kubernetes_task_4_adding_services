@@ -11,8 +11,16 @@ kubectl apply -f .infrastructure/service-nodeport.yml
 ```
 
 ## Test ClusterIP service from a busybox container
+
+The `busybox` pod uses the `ikulyk404/busyboxplus:curl` image, which includes `curl`.
 ```
 kubectl exec -n todoapp -it busybox -- curl http://todoapp-clusterip.todoapp.svc.cluster.local/api/ready/
+```
+Expected output: `OK`.
+
+If your busybox image has no `curl`, `wget` also works:
+```
+kubectl exec -n todoapp -it busybox -- wget -qO- http://todoapp-clusterip.todoapp.svc.cluster.local/api/ready/
 ```
 
 ## Test with service port-forward
