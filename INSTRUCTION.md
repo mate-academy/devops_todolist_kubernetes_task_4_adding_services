@@ -53,9 +53,21 @@ http://localhost:8000
 
 ## 5. Test using NodePort
 
-Open:
+Get the NodePort:
 
-http://localhost:30008
+kubectl get svc nodeport -n todoapp
+
+Get the node IP:
+
+kubectl get nodes -o wide
+
+Open the application using:
+
+http://<NODE_IP>:<NODE_PORT>
+
+For local clusters, you can also try:
+
+http://localhost:<NODE_PORT>
 
 ## 6. Check Services
 
