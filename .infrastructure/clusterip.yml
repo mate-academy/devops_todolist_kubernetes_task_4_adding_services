@@ -9,5 +9,5 @@ spec:
     app: todolist
   ports:
   - port: 8080
-    targetPort: 8080
+    targetPort: 8000
     protocol: TCP
