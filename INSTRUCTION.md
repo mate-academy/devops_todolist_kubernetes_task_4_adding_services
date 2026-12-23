@@ -29,7 +29,7 @@ kubectl exec -it busybox -n todoapp -- sh
 Call the service by its DNS name:
 
 ```
-curl http://todoapp-service.todoapp.svc.cluster.local
+wget -qO- http://todoapp-service.todoapp.svc.cluster.local
 ```
 
 You should see the HTML of the ToDo app. Type `exit` to leave the container.
